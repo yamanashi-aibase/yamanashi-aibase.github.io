@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI BASE - 2026年12月まとめ</title>
+    <link rel="stylesheet" href="../style.css" />
+    <style>
+      .entry-date {
+        display: block;
+        font-size: 0.78rem;
+        color: #999;
+        margin-bottom: 0.3rem;
+        font-variant-numeric: tabular-nums;
+      }
+      .entry-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+        margin-top: 0.5rem;
+      }
+      .tag {
+        display: inline-block;
+        padding: 0.15rem 0.55rem;
+        border-radius: 999px;
+        font-size: 0.72rem;
+        font-weight: 600;
+        background-color: #fde8ed;
+        color: #c0504d;
+        white-space: nowrap;
+      }
+      #view-tabs {
+        display: flex;
+        gap: 0.4rem;
+        margin: 1.2rem 0 0;
+      }
+      .tab-btn {
+        padding: 0.4rem 1.1rem;
+        border-radius: 6px 6px 0 0;
+        border: 1.5px solid #ddd;
+        border-bottom: 0;
+        background: #f7f7f7;
+        color: #888;
+        font-size: 0.85rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .tab-btn.active { background: #fff; color: #e85876; position: relative; bottom: -1px; z-index: 1; }
+      #tag-filter {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin: 0 0 2rem;
+        padding: 0.8rem 0.6rem;
+        border: 1.5px solid #ddd;
+        border-radius: 0 6px 6px 6px;
+      }
+      .filter-btn {
+        padding: 0.3rem 0.8rem;
+        border-radius: 999px;
+        border: 1.5px solid #ddd;
+        background: #fff;
+        color: #555;
+        font-size: 0.8rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.15s, color 0.15s, border-color 0.15s;
+      }
+      .filter-btn:hover { border-color: #e85876; color: #e85876; }
+      .filter-btn.active { background: #e85876; border-color: #e85876; color: #fff; }
+      .hidden { display: none !important; }
+      .entry-comment {
+        font-size: 0.85rem;
+        color: #666;
+        margin: 0.6rem 0 0.2rem;
+        padding: 0.4rem 0.75rem;
+        border-left: 3px solid #e85876;
+        background: #fdf5f7;
+        border-radius: 0 4px 4px 0;
+        white-space: pre-line;
+        line-height: 1.6;
+      }
+      .x-meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.3rem 0.8rem;
+        margin-top: 0.35rem;
+      }
+      .x-author { font-size: 0.78rem; color: #888; }
+      .x-preview { margin-top: 0.4rem; font-size: 0.85rem; }
+      .x-preview summary { cursor: pointer; color: #e85876; font-size: 0.78rem; font-weight: 600; }
+      .x-preview p {
+        margin: 0.4rem 0 0;
+        padding: 0.5rem 0.75rem;
+        background: #f8f8f8;
+        border-radius: 4px;
+        color: #555;
+        white-space: pre-line;
+        line-height: 1.6;
+      }
+      #timeline-view { display: block; }
+      .timeline-entry { padding: 0.75rem 0; border-bottom: 1px solid #f0f0f0; }
+      .timeline-meta { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.3rem; flex-wrap: wrap; }
+      .timeline-contributor { font-size: 0.78rem; font-weight: 600; color: #e85876; }
+      .timeline-category { font-size: 0.72rem; color: #aaa; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo-container">
+        <img src="../img/yamanashi-aibase.png" alt="AI BASE Logo" class="logo" />
+      </div>
+      <h1>AI BASE</h1>
+      <p class="tagline"><a href="../index.html">← Back to Home</a></p>
+    </header>
+
+    <main>
+      <article class="summary">
+        <h1>2026年12月まとめ - #朝活_202611-12</h1>
+
+        <div id="view-tabs">
+          <button class="tab-btn" data-view="category">カテゴリ別</button>
+          <button class="tab-btn active" data-view="timeline">時系列</button>
+        </div>
+        <div id="tag-filter"></div>
+        <div id="category-view" style="display:none">
+
+        <section class="category">
+          <h2>1. AIの業界・社会への広がり</h2>
+
+          <div class="contributor">
+            <h3>投稿者：t2hnd</h3>
+            <ul>
+              <li>
+                <span class="entry-date">2026/12/03</span>
+                <strong>Napster が AI 企業として教育分野へ、教師のデジタルツインを計画</strong><br />
+                <a href="https://japan.cnet.com/article/35252974/" target="_blank" rel="noopener noreferrer">https://japan.cnet.com/article/35252974/</a>
+                <div class="entry-tags">
+                  <span class="tag">#産業</span>
+                </div>
+                <div class="entry-comment">Napsterという単語につい反応してしまったけど今こんなことやってるんですね</div>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section class="category">
+          <h2>2. 開発ツール・プロトコルの動向</h2>
+
+          <div class="contributor">
+            <h3>投稿者：t2hnd</h3>
+            <ul>
+              <li>
+                <span class="entry-date">2026/12/01</span>
+                <strong>Cursor が Grok Build に、ゼロから書き直して3〜10倍高速化</strong><br />
+                <a href="https://x.com/build/status/2127470300136964424" target="_blank" rel="noopener noreferrer">https://x.com/build/status/2127470300136964424</a>
+                <div class="x-meta"><span class="x-author">@build（Grok Build）</span></div>
+                <details class="x-preview"><summary>ポスト本文</summary><p>Today, Cursor becomes Grok Build.
+
+We also rewrote it from scratch. It’s 3-10x faster and uses less memory.</p></details>
+                <div class="entry-tags">
+                  <span class="tag">#ツール</span>
+                  <span class="tag">#産業</span>
+                </div>
+              </li>
+              <li>
+                <span class="entry-date">2026/11/26</span>
+                <strong>MCP に新機能「Skills over MCP」がβ版で追加</strong><br />
+                <a href="https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html" target="_blank" rel="noopener noreferrer">https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html</a>
+                <div class="entry-tags">
+                  <span class="tag">#MCP</span>
+                  <span class="tag">#ツール</span>
+                  <span class="tag">#エージェント</span>
+                </div>
+              </li>
+              <li>
+                <span class="entry-date">2026/11/12</span>
+                <strong>AIエージェントで ISUCON2026 優勝、その準備ノート</strong><br />
+                <a href="https://zenn.dev/luvtechno/articles/isucon2026-preparation" target="_blank" rel="noopener noreferrer">https://zenn.dev/luvtechno/articles/isucon2026-preparation</a>
+                <div class="entry-tags">
+                  <span class="tag">#エージェント</span>
+                  <span class="tag">#Tips</span>
+                  <span class="tag">#解説</span>
+                </div>
+                <div class="entry-comment">Isuconというインフラエンジニア向けパフォーマンスチューニング競技会みたいな大会があるんですが、今年はAIエージェントに全部やらせた方が優勝して話題になってます。その方の事前準備ノート</div>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section class="category">
+          <h2>3. パーソナルAIエージェント Muse</h2>
+
+          <div class="contributor">
+            <h3>投稿者：りゅう</h3>
+            <ul>
+              <li>
+                <span class="entry-date">2026/11/30</span>
+                <strong>Muse→Google Colab で清水寺のドローン風動画を制作</strong><br />
+                <a href="https://x.com/tetumemo/status/2126854939565801475" target="_blank" rel="noopener noreferrer">https://x.com/tetumemo/status/2126854939565801475</a>
+                <div class="x-meta"><span class="x-author">@tetumemo（テツメモ｜AI図解×検証｜Newsletter）</span></div>
+                <details class="x-preview"><summary>ポスト本文</summary><p>📝 同じ清水寺で、今度はｔちょっとハラハラする感じで作ってみた！！
+動画はMuse→Google Colabで完成
+
+前回はゆったりした空撮だったので、今回はカメラの動きを真逆にしました
+
+・門をくぐる、低空の突入
+・舞台の柱をかすめる疾走
+・最後は急上昇で、京...</p></details>
+                <div class="entry-tags">
+                  <span class="tag">#エージェント</span>
+                  <span class="tag">#動画</span>
+                  <span class="tag">#Tips</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="contributor">
+            <h3>投稿者：t2hnd</h3>
+            <ul>
+              <li>
+                <span class="entry-date">2026/11/24</span>
+                <strong>Muse に後れを取るアップルとグーグル、AIエージェント競争の現状</strong><br />
+                <a href="https://www.watch.impress.co.jp/docs/series/nishida/2158551.html" target="_blank" rel="noopener noreferrer">https://www.watch.impress.co.jp/docs/series/nishida/2158551.html</a>
+                <div class="entry-tags">
+                  <span class="tag">#エージェント</span>
+                  <span class="tag">#産業</span>
+                  <span class="tag">#解説</span>
+                </div>
+                <div class="entry-comment">Muse盛り上がってますねー。Siri AIは思った以上に微妙…</div>
+              </li>
+              <li>
+                <span class="entry-date">2026/10/23</span>
+                <strong>パーソナルAIエージェント「Muse」に登録してみた</strong><br />
+                <a href="https://muse.ai/join" target="_blank" rel="noopener noreferrer">https://muse.ai/join</a>
+                <div class="entry-tags">
+                  <span class="tag">#エージェント</span>
+                  <span class="tag">#ツール</span>
+                </div>
+                <div class="entry-comment">登録してみました。
+
+パーソナルAIエージェント「Muse」をチェックしてみよう。参加後48時間以内に[設定]で私のコードを利用すると、私たち両方が10億のMuseトークンを獲得できます。
+
+コード: OODVUT</div>
+              </li>
+              <li>
+                <span class="entry-date">2026/10/23</span>
+                <strong>Muse が日本でも利用可能に</strong><br />
+                <a href="https://x.com/muse/status/2113404740931670283" target="_blank" rel="noopener noreferrer">https://x.com/muse/status/2113404740931670283</a>
+                <div class="x-meta"><span class="x-author">@Muse（Muse）</span></div>
+                <details class="x-preview"><summary>ポスト本文</summary><p>こんにちは日本！
+
+I came to eat sashimi and assist you in your everyday tasks...
+
+and I’m all out of sashimi.
+
+download here: https://t.co/T2OeSwX3GG 🇯🇵</p></details>
+                <div class="entry-tags">
+                  <span class="tag">#エージェント</span>
+                  <span class="tag">#ツール</span>
+                </div>
+                <div class="entry-comment">museも使えるようになりましたね</div>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section class="category">
+          <h2>4. モデルと研究の最前線</h2>
+
+          <div class="contributor">
+            <h3>投稿者：t2hnd</h3>
+            <ul>
+              <li>
+                <span class="entry-date">2026/11/27</span>
+                <strong>GPT-6.2 Astra が1808年のスケッチブックの作者を22分で特定</strong><br />
+                <a href="https://gigazine.net/news/20261126-gpt-62-astra-solves-a-historical-mystery/" target="_blank" rel="noopener noreferrer">https://gigazine.net/news/20261126-gpt-62-astra-solves-a-historical-mystery/</a>
+                <div class="entry-tags">
+                  <span class="tag">#OpenAI</span>
+                  <span class="tag">#モデル</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="contributor">
+            <h3>投稿者：oto175</h3>
+            <ul>
+              <li>
+                <span class="entry-date">2026/11/26</span>
+                <strong>論文: 言語モデルが推論中に自分の重みを書き換えて賢くなる</strong><br />
+                <a href="https://arxiv.org/abs/2611.21885" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2611.21885</a>
+                <div class="entry-tags">
+                  <span class="tag">#モデル</span>
+                  <span class="tag">#解説</span>
+                </div>
+                <div class="entry-comment">今の言語モデルは学習時にGPUを使って重み（パラメータ）を計算して固定される（それ以上は賢くなれない）。推論時にもリソースを使うけど課題を解いたからといって賢くなるわけでは無い（重みは固定）。
+勾配計算やGPUによる再学習を使わず、自分自身の重みを推論とPythonコードで書き換えて賢くなれるかを検証した論文。未知の数学問題に強くなるらしい。人間もそうだよね。学習と推論を分けておらず、推論時にも平行して学習して賢くなっている</div>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section class="category">
+          <h2>5. サービスの料金・セキュリティ</h2>
+
+          <div class="contributor">
+            <h3>投稿者：t2hnd</h3>
+            <ul>
+              <li>
+                <span class="entry-date">2026/11/26</span>
+                <strong>ChatGPT で作った Web サイトのホスティングが2月から有料に</strong><br />
+                <a href="https://weekly.ascii.jp/elem/000/004/454/4454606/" target="_blank" rel="noopener noreferrer">https://weekly.ascii.jp/elem/000/004/454/4454606/</a>
+                <div class="entry-tags">
+                  <span class="tag">#OpenAI</span>
+                  <span class="tag">#規約</span>
+                </div>
+                <div class="entry-comment">ChatGPTのsites、結構便利に使ってたけど有料化するんですね。ホスティング環境移そうとしてたから早めにやろう</div>
+              </li>
+              <li>
+                <span class="entry-date">2026/11/12</span>
+                <strong>Notion AI のチャット記録が委託先経由で漏えいの恐れ</strong><br />
+                <a href="https://www.itmedia.co.jp/aiplus/article/2611/11/2000003104/" target="_blank" rel="noopener noreferrer">https://www.itmedia.co.jp/aiplus/article/2611/11/2000003104/</a>
+                <div class="entry-tags">
+                  <span class="tag">#セキュリティ</span>
+                </div>
+                <div class="entry-comment">Notion AIのチャットログ流出…</div>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section class="category">
+          <h2>6. Claudeの新モデル・新機能</h2>
+
+          <div class="contributor">
+            <h3>投稿者：t2hnd</h3>
+            <ul>
+              <li>
+                <span class="entry-date">2026/11/12</span>
+                <strong>Claude Fable 5.2 向けプロンプトガイド公開</strong><br />
+                <a href="https://platform.claude.com/docs/ja/build-with-claude/prompt-engineering/prompting-claude-fable-5-2" target="_blank" rel="noopener noreferrer">https://platform.claude.com/docs/ja/build-with-claude/prompt-engineering/prompting-claude-fable-5-2</a>
+                <div class="entry-tags">
+                  <span class="tag">#Anthropic</span>
+                  <span class="tag">#Claude</span>
+                  <span class="tag">#モデル</span>
+                  <span class="tag">#ドキュメント</span>
+                </div>
+                <div class="entry-comment">Fable 5.2 きてた</div>
+              </li>
+              <li>
+                <span class="entry-date">2026/11/12</span>
+                <strong>Claude Whiteboards / Sheets / Data が登場</strong><br />
+                <a href="https://claude.com/resources/articles/sheets-whiteboards-data" target="_blank" rel="noopener noreferrer">https://claude.com/resources/articles/sheets-whiteboards-data</a>
+                <div class="entry-tags">
+                  <span class="tag">#Anthropic</span>
+                  <span class="tag">#Claude</span>
+                  <span class="tag">#ツール</span>
+                </div>
+                <div class="entry-comment">Claudeなんか色々機能増やしてますね</div>
+              </li>
+            </ul>
+          </div>
+          <div class="contributor">
+            <h3>投稿者：りゅう</h3>
+            <ul>
+              <li>
+                <span class="entry-date">2026/10/23</span>
+                <strong>Claude Duet のウェイトリスト申込方法</strong><br />
+                <a href="https://x.com/akira_papa_IT/status/2113064764356358445" target="_blank" rel="noopener noreferrer">https://x.com/akira_papa_IT/status/2113064764356358445</a>
+                <div class="x-meta"><span class="x-author">@akira_papa_IT（あきらパパ【生成AI活用エンジニア&amp;３児のパパ】 ...）</span></div>
+                <details class="x-preview"><summary>ポスト本文</summary><p>Duetのウェイトリスト申込完了🎵以下から申込できます👇
+・Claude Duet \| Your personal AI assistant
+　　URL: https://t.co/RSM9IV7JoS</p></details>
+                <div class="entry-tags">
+                  <span class="tag">#Claude</span>
+                  <span class="tag">#エージェント</span>
+                  <span class="tag">#Tips</span>
+                </div>
+              </li>
+              <li>
+                <span class="entry-date">2026/10/23</span>
+                <strong>先回り型エージェントアプリ「Claude Duet」発表</strong><br />
+                <a href="https://x.com/masahirochaen/status/2113213718813438203" target="_blank" rel="noopener noreferrer">https://x.com/masahirochaen/status/2113213718813438203</a>
+                <div class="x-meta"><span class="x-author">@masahirochaen（チャエン | デジライズ CEO《重要AIニュースを毎日...）</span></div>
+                <details class="x-preview"><summary>ポスト本文</summary><p>【速報】Anthropicが新アプリ「Claude Duet」を発表。頼む前にClaudeの方から動いてくれる、先回り型のエージェントです。
+
+優秀な秘書がスマホに常駐する感覚に近い。経営者や個人事業主ほど効きそう。Grok bot、Dots、Muse的なサービス。
+
+・毎朝、連携アプリから...</p></details>
+                <div class="entry-tags">
+                  <span class="tag">#Anthropic</span>
+                  <span class="tag">#Claude</span>
+                  <span class="tag">#エージェント</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+        </div>
+        <div id="timeline-view"></div>
+      </article>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 AI BASE. All rights reserved.</p>
+    </footer>
+
+    <script>
+      (function () {
+        let currentView = 'timeline';
+        let currentTag = '';
+
+        const tagSet = new Set();
+        document.querySelectorAll('.entry-tags .tag').forEach(el => tagSet.add(el.textContent.trim()));
+
+        const bar = document.getElementById('tag-filter');
+        const makeBtn = (label, value) => {
+          const btn = document.createElement('button');
+          btn.className = 'filter-btn' + (value === '' ? ' active' : '');
+          btn.textContent = label;
+          btn.dataset.tag = value;
+          bar.appendChild(btn);
+        };
+        makeBtn('すべて', '');
+        tagSet.forEach(t => makeBtn(t, t));
+
+        // Build the timeline view by flattening category → contributor → entries
+        // (read straight out of the category view's DOM, then sorted by date).
+        const timeline = document.getElementById('timeline-view');
+        const items = [];
+        document.querySelectorAll('#category-view .category').forEach(section => {
+          const category = section.querySelector('h2').textContent.replace(/^\d+\.\s*/, '');
+          section.querySelectorAll('.contributor').forEach(contributor => {
+            const user = contributor.querySelector('h3').textContent.replace('投稿者：', '');
+            contributor.querySelectorAll('li').forEach(li => {
+              const date = li.querySelector('.entry-date')?.textContent.trim() || '';
+              const tags = Array.from(li.querySelectorAll('.tag')).map(t => t.textContent.trim());
+              items.push({ category, user, date, tags, li });
+            });
+          });
+        });
+        items.sort((a, b) => a.date.localeCompare(b.date));
+        items.forEach(({ category, user, date, tags, li }) => {
+          const entry = document.createElement('div');
+          entry.className = 'timeline-entry';
+          entry.dataset.tags = JSON.stringify(tags);
+          entry.innerHTML = '<div class="timeline-meta"><span class="entry-date" style="display:inline">' +
+            date + '</span><span class="timeline-contributor"></span><span class="timeline-category"></span></div>';
+          entry.querySelector('.timeline-contributor').textContent = user;
+          entry.querySelector('.timeline-category').textContent = category;
+          const clone = li.cloneNode(true);
+          clone.querySelector('.entry-date')?.remove();
+          entry.insertAdjacentHTML('beforeend', clone.innerHTML);
+          timeline.appendChild(entry);
+        });
+
+        const applyFilter = () => {
+          const all = currentTag === '';
+          if (currentView === 'timeline') {
+            document.querySelectorAll('.timeline-entry').forEach(entry => {
+              entry.classList.toggle('hidden', !all && !JSON.parse(entry.dataset.tags).includes(currentTag));
+            });
+            return;
+          }
+          document.querySelectorAll('#category-view li').forEach(li => {
+            const liTags = Array.from(li.querySelectorAll('.tag')).map(t => t.textContent.trim());
+            li.classList.toggle('hidden', !all && !liTags.includes(currentTag));
+          });
+          document.querySelectorAll('.contributor').forEach(div => {
+            div.classList.toggle('hidden', !div.querySelector('li:not(.hidden)'));
+          });
+          document.querySelectorAll('.category').forEach(sec => {
+            sec.classList.toggle('hidden', !sec.querySelector('li:not(.hidden)'));
+          });
+        };
+
+        document.getElementById('view-tabs').addEventListener('click', e => {
+          const btn = e.target.closest('.tab-btn');
+          if (!btn) return;
+          document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentView = btn.dataset.view;
+          document.getElementById('category-view').style.display = currentView === 'category' ? 'block' : 'none';
+          timeline.style.display = currentView === 'timeline' ? 'block' : 'none';
+          applyFilter();
+        });
+
+        bar.addEventListener('click', e => {
+          const btn = e.target.closest('.filter-btn');
+          if (!btn) return;
+          bar.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentTag = btn.dataset.tag;
+          applyFilter();
+        });
+      })();
+    </script>
+  </body>
+</html>
